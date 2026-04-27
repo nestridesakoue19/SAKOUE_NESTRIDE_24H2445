@@ -11,7 +11,7 @@ Architecture:
 
 import gi
 gi.require_version('Gtk', '3.0')
-from gi.repository import Gtk, Gdk, Pango
+from gi.repository import Gtk, Gdk, Pango, GLib
 
 import matplotlib
 matplotlib.use('GTK3Agg')
@@ -350,10 +350,9 @@ class ProfessionalGUI(Gtk.Window):
             medal_lbl = Gtk.Label(label=medals[i])
             row_box.pack_start(medal_lbl, False, False, 0)
 
-            name_lbl = Gtk.Label(label=prod['name'], xalign=0)
-            name_lbl.get_style_context().add_class("product-name")
-            name_lbl.set_ellipsize(Pango.EllipsizeMode.END)
-            name_lbl.set_max_width_chars(50)
+            escaped_name = GLib.markup_escape_text(prod['name'])
+            name_lbl = Gtk.Label(label=escaped_name, xalign=0)
+            name_lbl.set_use_markup(True)
             row_box.pack_start(name_lbl, True, True, 0)
 
             val_lbl = Gtk.Label(xalign=1)
