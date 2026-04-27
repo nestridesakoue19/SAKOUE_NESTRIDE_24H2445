@@ -1,0 +1,46 @@
+======================================================================
+       RAPPORT D'ANALYSE DESCRIPTIVE - E-COMMERCE
+======================================================================
+
+Date de génération: 2026-04-27 12:01:43
+Nombre d'enregistrements analysés: 15
+
+1. STATISTIQUES GÉNÉRALES
+----------------------------------------------------------------------
+  • Nombre total de produits: 15
+  • Prix moyen: 191.72 €
+  • Prix médian: 132.06 €
+  • Prix minimum: 16.18 €
+  • Prix maximum: 596.14 €
+  • Écart-type des prix: 159.20 €
+  • Note moyenne: 4.56/5.0
+  • Total des avis: 32,850
+
+2. RÉPARTITION PAR CATÉGORIE
+----------------------------------------------------------------------
+  • Accessoires: 5 produits (33.3%)
+  • Informatique: 3 produits (20.0%)
+  • Gaming: 3 produits (20.0%)
+  • Électronique: 2 produits (13.3%)
+  • Audio: 2 produits (13.3%)
+
+3. TOP 3 PRODUITS (PAR NOTE)
+----------------------------------------------------------------------
+1. Casque Gaming HyperX Cloud
+   Note: 4.9/5.0 | Prix: 103.25 €
+
+2. SSD Samsung 1TB NVMe
+   Note: 4.9/5.0 | Prix: 112.74 €
+
+3. Souris sans fil Logitech MX
+   Note: 4.8/5.0 | Prix: 70.93 €
+
+4. ANALYSES ET RECOMMANDATIONS
+----------------------------------------------------------------------
+  • ✓ Gamme de prix accessible (moyenne < 200€)
+  • ✓ Excellente satisfaction client (note ≥ 4.5)
+  • ✓ Fort engagement client (moyenne 2190 avis/produit)
+
+======================================================================
+Fin du rapport
+======================================================================

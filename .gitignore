@@ -1,0 +1,15 @@
+# Build and Dist
+build/
+dist/
+__pycache__/
+*.spec
+
+# Data and Logs
+*.db
+*.log
+*.csv
+*.png
+
+# Environments
+venv/
+.env
