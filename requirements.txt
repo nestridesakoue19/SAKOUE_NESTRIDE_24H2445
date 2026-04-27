@@ -1,6 +1,7 @@
-requests
 pandas
+seaborn
+requests
+beautifulsoup4
 matplotlib
 numpy
-seaborn
-PyGObject
+streamlit
